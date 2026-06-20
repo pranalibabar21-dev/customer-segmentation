@@ -1,0 +1,4 @@
+Segment,Accuracy,Precision,Recall,F1 Score,ROC AUC,Best Parameters
+0,0.9607843137254902,1.0,0.75,0.8571428571428571,1.0,"{'max_depth': 5, 'min_samples_split': 5, 'n_estimators': 200}"
+1,1.0,1.0,1.0,1.0,1.0,"{'max_depth': 5, 'min_samples_split': 2, 'n_estimators': 100}"
+2,1.0,0.0,0.0,0.0,,"{'max_depth': 5, 'min_samples_split': 5, 'n_estimators': 200}"

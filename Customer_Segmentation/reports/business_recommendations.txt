@@ -1,0 +1,10 @@
+CUSTOMER SEGMENT RECOMMENDATIONS
+
+Segment 0 - Premium Customers
+Offer VIP rewards and loyalty programs.
+
+Segment 1 - Budget Customers
+Provide discounts and promotional offers.
+
+Segment 2 - Loyal Customers
+Create referral and membership programs.
